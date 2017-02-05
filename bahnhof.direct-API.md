@@ -22,10 +22,11 @@ Result:
       "stop_lon":8.646005,
       "stop_lat":50.241906
    },
-   // Distance in m
    "distance":2863.506393556657
 }
 ```
+
+`distance` is distance in meters between the input coordinates and the coordinates of the stop.
 
 # Stops by lon/lat
 
@@ -100,3 +101,5 @@ Result:
    }
 ]
 ```
+
+`distance` is distance in meters between the input coordinates and the coordinates of the stop.
